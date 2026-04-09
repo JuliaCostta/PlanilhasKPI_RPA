@@ -1,0 +1,20 @@
+# UiPath
+.project
+.settings/
+.nuget/
+.vs/
+*.local
+*.log
+
+# Pastas de execução
+output/
+temp/
+logs/
+
+# Excel/CSV
+*.xlsx
+*.csv
+
+# Screenshots / debug
+*.png
+*.jpg
